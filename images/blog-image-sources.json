@@ -2,6 +2,21 @@
   "verified_on": "2026-10-30",
   "images": [
     {
+      "file": "common-raven-steamboat-point.jpg",
+      "article": "finding-ground.html",
+      "title": "Common Raven, Steamboat Point",
+      "creator": "Neal Herbert, National Park Service",
+      "source_url": "https://npgallery.nps.gov/AssetDetail/4aa1146f-40ff-475a-b55d-f9643524c3a8",
+      "download_url": "https://npgallery.nps.gov/GetAsset/4aa1146f-40ff-475a-b55d-f9643524c3a8/proxymdres.jpg",
+      "license": "Public domain",
+      "license_url": "https://npgallery.nps.gov/AssetDetail/4aa1146f-40ff-475a-b55d-f9643524c3a8",
+      "provenance": "Yellowstone National Park, National Park Service Digital Asset Management System.",
+      "modifications": "NPS medium JPEG.",
+      "width": 1363,
+      "height": 909,
+      "sha256": "a3b13e12d5812f5beb852a2d55279a48af5977c19defa867ac9c6d651a533b61"
+    },
+    {
       "file": "saint-paul-writing.jpg",
       "article": "ai-cant-answer-your-biblical-questions.html",
       "title": "Saint Paul Writing His Epistles, c. 1618–1620",
