@@ -2,6 +2,21 @@
   "verified_on": "2026-10-30",
   "images": [
     {
+      "file": "anthropic-amodei.jpg",
+      "article": "anthropics-malevolence.html",
+      "title": "Anthropic co-founders Dario and Daniela Amodei",
+      "creator": "Anthropic",
+      "source_url": "https://www.anthropic.com/news",
+      "download_url": "https://www.anthropic.com/press-kit",
+      "license": "Anthropic press kit, editorial use",
+      "license_url": "https://www.anthropic.com/news",
+      "provenance": "Anthropic media resources, Anthropic leadership, Headshots, Anthropic-dario-daniela.jpg.",
+      "modifications": "Resized for the web.",
+      "width": 1440,
+      "height": 960,
+      "sha256": "c8fee7b40129e9345553d57f9fe8801c2206fbd5cf6490deae520838b493cb7f"
+    },
+    {
       "file": "common-raven-steamboat-point.jpg",
       "article": "finding-ground.html",
       "title": "Common Raven, Steamboat Point",
